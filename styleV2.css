@@ -1,0 +1,35 @@
+h1, h2 {
+    color: purple;
+    font-family: "Papyrus";
+}
+
+ul {
+    list-style-type: none;  
+    margin: 0;               
+    padding: 0;              
+    background-color: grey;  
+  }
+  
+  li {
+    display: inline-block;   
+  }
+  
+  li a {
+    display: block;          
+    padding: 16px;           
+    color: black;            
+    text-decoration: none;  
+  }
+
+  li a:hover {
+    background-color: #AAA;   /* changes background when hovered */
+  }
+
+  footer {
+    background-color: #DDD;   /* light gray background */
+    color: #555;              /* medium gray text */
+    text-align: center;       /* centers the text */
+    padding: 16px;            /* vertical space around the text */
+  }
+
+  

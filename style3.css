@@ -1,0 +1,8 @@
+.static {
+    position: static;
+}
+
+.fixed {
+    position: fixed; 
+    top: 100px
+}
